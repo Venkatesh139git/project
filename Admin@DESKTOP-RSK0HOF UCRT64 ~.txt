@@ -1,0 +1,317 @@
+Admin@DESKTOP-RSK0HOF UCRT64 ~
+$ cd desktop
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop (master)
+$ cd project/
+bash: cd: project/: No such file or directory
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop (master)
+$ mkdir project/
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop (master)
+$ cd project
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git init
+Initialized empty Git repository in C:/Users/Admin/Desktop/project/.git/
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ ls
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ touch f1.txt f4.txt index.html
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ ls
+f1.txt  f4.txt  index.html
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ vi index.html
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ vi index.html
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git add
+Nothing specified, nothing added.
+hint: Maybe you wanted to say 'git add .'?
+hint: Disable this message with "git config set advice.addEmptyPathspec false"
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git add .
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git commit -m "1st commit"
+[master (root-commit) 16f95cd] 1st commit
+ 3 files changed, 1 insertion(+)
+ create mode 100644 f1.txt
+ create mode 100644 f4.txt
+ create mode 100644 index.html
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git remote -v
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git remote add origin git@github.com:Venkatesh139git/project.git
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git remote -v
+origin  git@github.com:Venkatesh139git/project.git (fetch)
+origin  git@github.com:Venkatesh139git/project.git (push)
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git push -u origin master
+The authenticity of host 'github.com (135.235.149.144)' can't be established.
+ED25519 key fingerprint is: SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])?
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ ssh-keygen -t ed25519 -C "lavanya.lakkur@gmail.com"
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (/c/Users/Admin/.ssh/id_ed25519):
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ ssh-keygen -t ed25519 -C "139hmvenkatesh@gmail.com"
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (/c/Users/Admin/.ssh/id_ed25519):
+Created directory '/c/Users/Admin/.ssh'.
+Enter passphrase for "/c/Users/Admin/.ssh/id_ed25519" (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /c/Users/Admin/.ssh/id_ed25519
+Your public key has been saved in /c/Users/Admin/.ssh/id_ed25519.pub
+The key fingerprint is:
+SHA256:JVESaJuiRwdwosZkTyVqGCEPMSQwPFTUAs4Z9BKM3eg 139hmvenkatesh@gmail.com
+The key's randomart image is:
++--[ED25519 256]--+
+|^&*O+. .+o.      |
+|@@@++.o  o       |
+|o@oo.o o. .      |
+|o E o +  o       |
+|   o o  S        |
+|  . .            |
+|   .             |
+|                 |
+|                 |
++----[SHA256]-----+
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ cat ~/.ssh/id_ed25519.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJObYfELya4wDlnwaZTTOIqkKRymWz+w/n4EaEqeDILx 139hmvenkatesh@gmail.com
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ ssh -T git@github.com
+The authenticity of host 'github.com (20.207.73.82)' can't be established.
+ED25519 key fingerprint is: SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'github.com' (ED25519) to the list of known hosts.
+Enter passphrase for key '/c/Users/Admin/.ssh/id_ed25519':
+Hi Venkatesh139git! You've successfully authenticated, but GitHub does not provide shell access.
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git remote -v
+origin  git@github.com:Venkatesh139git/project.git (fetch)
+origin  git@github.com:Venkatesh139git/project.git (push)
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git remote add origin git@github.com:Venkatesh139git/project.git
+error: remote origin already exists.
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git remote -v
+origin  git@github.com:Venkatesh139git/project.git (fetch)
+origin  git@github.com:Venkatesh139git/project.git (push)
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git push -u origin master
+Enter passphrase for key '/c/Users/Admin/.ssh/id_ed25519':
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 269 bytes | 269.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:Venkatesh139git/project.git
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git branch
+* master
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git branch dev-project
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git branch
+  dev-project
+* master
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git log --oneline
+16f95cd (HEAD -> master, origin/master, dev-project) 1st commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git checkout dev-project
+Switched to branch 'dev-project'
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git log --oneline
+16f95cd (HEAD -> dev-project, origin/master, master) 1st commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ touch style.css
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ ls
+f1.txt  f4.txt  index.html  style.css
+
+
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ vi style.css
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git add .
+warning: in the working copy of 'style.css', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git coomit -m "feature commit"
+git: 'coomit' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git commit -m "feature commit"
+[dev-project 705dd01] feature commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 style.css
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git log --oneline
+705dd01 (HEAD -> dev-project) feature commit
+16f95cd (origin/master, master) 1st commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git log --oneline
+16f95cd (HEAD -> master, origin/master) 1st commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git branch
+  dev-project
+* master
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git branch prd-proj
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git log -- oneline
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git branch
+  dev-project
+* master
+  prd-proj
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git checkout -b test-abc
+Switched to a new branch 'test-abc'
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (test-abc)
+$ git branch
+  dev-project
+  master
+  prd-proj
+* test-abc
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (test-abc)
+$ git switch dev-project
+Switched to branch 'dev-project'
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git branch
+* dev-project
+  master
+  prd-proj
+  test-abc
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git switch -c mannual project
+fatal: invalid reference: project
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git switch -c manual-proj
+Switched to a new branch 'manual-proj'
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (manual-proj)
+$ git branch -d test-abc
+Deleted branch test-abc (was 16f95cd).
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (manual-proj)
+$ git branch
+  dev-project
+* manual-proj
+  master
+  prd-proj
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (manual-proj)
+$ git branch -d mannual-proj
+error: branch 'mannual-proj' not found
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (manual-proj)
+$ git checkout dev-proj
+error: pathspec 'dev-proj' did not match any file(s) known to git
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (manual-proj)
+$ git checkout dev-project
+Switched to branch 'dev-project'
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git log --oneline
+705dd01 (HEAD -> dev-project, manual-proj) feature commit
+16f95cd (origin/master, prd-proj, master) 1st commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git switch master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git merge dev-project
+Updating 16f95cd..705dd01
+Fast-forward
+ style.css | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 style.css
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git log --oneline
+705dd01 (HEAD -> master, manual-proj, dev-project) feature commit
+16f95cd (origin/master, prd-proj) 1st commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git checkout dev-oroject
+error: pathspec 'dev-oroject' did not match any file(s) known to git
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (master)
+$ git checkout dev-project
+Switched to branch 'dev-project'
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$ git log --oneline
+705dd01 (HEAD -> dev-project, master, manual-proj) feature commit
+16f95cd (origin/master, prd-proj) 1st commit
+
+Admin@DESKTOP-RSK0HOF UCRT64 ~/desktop/project (dev-project)
+$
